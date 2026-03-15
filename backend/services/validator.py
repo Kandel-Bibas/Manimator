@@ -1,6 +1,6 @@
 import ast
 
-ALLOWED_MODULES = {"manim", "numpy", "math", "colour"}
+ALLOWED_MODULES = {"manim", "numpy", "math", "colour", "random", "itertools", "functools"}
 
 
 def validate_code(code: str) -> tuple[bool, str | None]:
